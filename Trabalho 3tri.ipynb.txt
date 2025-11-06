@@ -1,0 +1,156 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0382a622",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(\"Desafio de Matemática da TechAcademy\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4ce97382",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "nivel = \"Avançado\"\n",
+    "\n",
+    "print(nivel, \"Desafio de Matemática — resolva e aprenda!\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8876cf9f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(f\"{nivel} Desafio de Matemática — começando agora!\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "69251ae0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Cálculo de consumo energético\n",
+    "\n",
+    "# Cada aparelho consome uma certa quantidade de kWh por hora de uso:\n",
+    "# Geladeira: 1.2 kWh\n",
+    "# TV: 0.4 kWh\n",
+    "# Computador: 0.8 kWh\n",
+    "\n",
+    "geladeira = 1.2\n",
+    "tv = 0.4\n",
+    "computador = 0.8\n",
+    "\n",
+    "# Horas de uso por dia\n",
+    "horas_geladeira = 24\n",
+    "horas_tv = 5\n",
+    "horas_computador = 6\n",
+    "\n",
+    "# Cálculo de consumo total diário\n",
+    "consumo_total = (geladeira * horas_geladeira) + (tv * horas_tv) + (computador * horas_computador)\n",
+    "print(\"Consumo total diário:\", consumo_total, \"kWh\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "828b1720",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Operações básicas de matemática financeira\n",
+    "valor_produto = 250\n",
+    "desconto = 10  # em %\n",
+    "\n",
+    "valor_final = valor_produto - (valor_produto * desconto / 100)\n",
+    "print(\"Valor com desconto:\", valor_final)\n",
+    "\n",
+    "parcelas = 5\n",
+    "valor_parcela = valor_final / parcelas\n",
+    "print(\"Valor por parcela:\", valor_parcela)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5bf52c67",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Estrutura condicional\n",
+    "\n",
+    "media = 6.8\n",
+    "\n",
+    "if media >= 9:\n",
+    "    print(\"Excelente desempenho!\")\n",
+    "elif media >= 7:\n",
+    "    print(\"Bom desempenho!\")\n",
+    "elif media >= 5:\n",
+    "    print(\"Regular, precisa melhorar.\")\n",
+    "else:\n",
+    "    print(\"Reprovado.\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "30397d8d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Laço de repetição\n",
+    "\n",
+    "for numero in range(2, 11, 2):\n",
+    "    print(\"Número par:\", numero)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1c0fc91b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Trabalhando com listas\n",
+    "\n",
+    "nomes = [\"Lucas\", \"Ana\", \"Pedro\", \"Marina\"]\n",
+    "idades = [18, 22, 20, 19]\n",
+    "\n",
+    "for i in range(len(nomes)):\n",
+    "    print(f\"{nomes[i]} tem {idades[i]} anos.\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "064f82d9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Função para calcular aumento de salário\n",
+    "\n",
+    "def aumento_salario(salario, percentual):\n",
+    "    novo_salario = salario + (salario * percentual / 100)\n",
+    "    return novo_salario\n",
+    "\n",
+    "salario_atual = 2500\n",
+    "percentual_aumento = 12\n",
+    "novo_salario = aumento_salario(salario_atual, percentual_aumento)\n",
+    "\n",
+    "print(f\"Novo salário após aumento de {percentual_aumento}%: R$ {novo_salario:.2f}\")"
+   ]
+  }
+ ],
+ "metadata": {},
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
